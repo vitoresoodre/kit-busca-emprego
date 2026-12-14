@@ -1,0 +1,9 @@
+{
+  "pasta": "Empresa Exemplo - Analista de BI",
+  "termos": ["power bi", "dax", "sql", "python", "tableau"],
+  "cargo": "Analista de BI Pleno | Power BI | DAX | SQL",
+  "resumo": [
+    "Analista de Dados com 5 anos de experiência em varejo e logística, com foco em Power BI, DAX, SQL e modelagem dimensional.",
+    "Na Loja Fictícia, criei o painel de ruptura usado por 40 lojas e reduzi o fechamento semanal de indicadores de 2 dias para 3 horas."
+  ]
+}

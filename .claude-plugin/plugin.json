@@ -1,0 +1,9 @@
+{
+  "name": "copiloto-de-vagas",
+  "displayName": "Copiloto de Vagas",
+  "version": "0.1.0",
+  "description": "Copiloto de Vagas: kit gratuito para quem procura emprego: perfil baseado em fatos, CV por vaga com checagem de ATS, busca e compatibilidade de vagas, faixa salarial, preparação de entrevista e revisão de posts.",
+  "license": "MIT",
+  "keywords": ["emprego", "curriculo", "cv", "ats", "vagas", "entrevista", "salario", "pt-br"],
+  "author": { "name": "Vitor Eduardo Sodré Carneiro", "url": "https://github.com/vitoresoodre" }
+}

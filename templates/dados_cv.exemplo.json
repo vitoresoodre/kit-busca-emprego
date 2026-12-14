@@ -1,0 +1,42 @@
+{
+  "idioma": "pt",
+  "nome": "Marina Exemplo Costa",
+  "cargo": "Analista de Dados Pleno | SQL | Power BI | Python",
+  "contato": "Recife, PE, Brasil | +55 81 90000-0000 | marina.exemplo@example.com | linkedin.com/in/marina-exemplo-ficticia",
+  "resumo": [
+    "Analista de Dados com 5 anos de experiência em varejo e logística. Construo consultas em SQL, painéis em Power BI e automações em Python que as áreas de operação usam no dia a dia.",
+    "Na Loja Fictícia, reduzi o fechamento semanal de indicadores de 2 dias para 3 horas e criei o painel de ruptura usado por 40 lojas."
+  ],
+  "competencias": [
+    { "grupo": "Análise e visualização", "itens": "Power BI, DAX, Excel avançado" },
+    { "grupo": "Linguagens", "itens": "SQL, Python (pandas)" },
+    { "grupo": "Bancos de dados", "itens": "PostgreSQL, SQL Server" },
+    { "grupo": "Práticas", "itens": "modelagem dimensional, qualidade de dados, documentação" }
+  ],
+  "experiencia": [
+    {
+      "empresa": "Loja Fictícia",
+      "cargo": "Analista de Dados Pleno",
+      "periodo": "2023 - 2026",
+      "bullets": [
+        "Automatizei em Python e SQL o fechamento semanal de indicadores, reduzindo o tempo de 2 dias para 3 horas.",
+        "Criei em Power BI o painel de ruptura de estoque usado por 40 lojas.",
+        "Modelei no PostgreSQL a base de vendas em esquema estrela, consultada pelas áreas comercial e de operação."
+      ]
+    },
+    {
+      "empresa": "Transportes Imaginários",
+      "cargo": "Assistente e depois Analista de Dados Júnior",
+      "periodo": "2021 - 2023",
+      "bullets": [
+        "Escrevi consultas em SQL Server para acompanhar prazos de entrega por rota.",
+        "Padronizei em Excel os relatórios mensais de frete."
+      ]
+    }
+  ],
+  "formacao": [
+    { "curso": "Tecnólogo em Análise e Desenvolvimento de Sistemas", "instituicao": "Faculdade Exemplo", "ano": "2021" }
+  ],
+  "certificacoes": ["Microsoft Certified: Power BI Data Analyst Associate (PL-300)"],
+  "idiomas": "Português: nativo | Inglês: intermediário"
+}

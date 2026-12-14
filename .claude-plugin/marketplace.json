@@ -1,0 +1,12 @@
+{
+  "name": "copiloto-de-vagas-local",
+  "description": "Marketplace local do Copiloto de Vagas.",
+  "owner": { "name": "Copiloto de Vagas" },
+  "plugins": [
+    {
+      "name": "copiloto-de-vagas",
+      "source": "./",
+      "description": "Kit gratuito para quem procura emprego: CV por vaga, ATS, busca de vagas, faixa salarial e entrevista."
+    }
+  ]
+}

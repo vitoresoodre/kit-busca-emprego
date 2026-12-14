@@ -1,0 +1,10 @@
+perfil/
+saida/
+listas/
+entrevistas/
+vagas/
+candidaturas.md
+CLAUDE.md
+*.pdf
+*.docx
+.env
